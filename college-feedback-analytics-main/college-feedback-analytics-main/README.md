@@ -24,3 +24,4 @@ To simplify college feedback collection and provide administrators with a centra
 
 ## Deployment
 The application is deployed on an AWS EC2 Ubuntu instance using Apache, PHP, and MySQL.
+CI/CD deployment test successful.
